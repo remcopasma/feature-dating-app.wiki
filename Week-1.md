@@ -1,4 +1,4 @@
-# Onderzoek naar huidige dating Apps en websites.
+# Onderzoek naar huidige dating Apps en Websites.
 Om een goed beeld te krijgen van hoe dating apps werken wil ik mij gaan verdiepen in een aantal dating apps/websites.
 Omdat ik mij bezig wil houden met hoe een match wordt bepaald wil ik mij ook gaan verdiepen in algoritmes.
 Het betreft de volgende dating apps/websites:
@@ -32,11 +32,9 @@ https://www.novamora.nl/
 
 ## Job Story (Dating voor sporter)
 Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sporten moet er een resultaat in de vorm van punten of percentage uitkomen. \
-Persoon 1 tennis voetbal Basketball
-Persoon 2 Voetbal Tennis zwemmen
 
 Gebruiker vult een formulier in geeft zijn voorkeuren van sport aan.
-Hierna wordt er een match percentage per persoon weergeven
+Hierna wordt er een match percentage per persoon weergeven met mensen die in de database staan.
 
 
 
