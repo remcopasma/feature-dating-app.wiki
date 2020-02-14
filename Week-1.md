@@ -16,7 +16,7 @@ Van te voren moet je een persoonlijkheidstest invullen die uiteindelijk de basis
 **Functionaliteiten**: Glimlach versturen, Bericht versturen en Liken.\
 **Matchen**: Op basis van het invullen van een persoonlijkheidstest(20 minuten) worden er personen getoond die dichtbij jou persoonlijkheid passen. Hier hangt een score aan vast die matching punten heten.
 
-## happn:
+## Happn:
 https://www.happn.com/nl/ \ 
 Happn is een app die is ontwikkeld om mensen terug te vinden die je op straat of in café tegen bent gekomen.
 **Functionaliteiten**
