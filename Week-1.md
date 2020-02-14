@@ -31,7 +31,7 @@ https://www.novamora.nl/
 
 
 ## Job Story
-Op basis van welke data worden er personen getoond?
+Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sporten moet er een resultaat in de vorm van punten of percentage uitkomen.
 Persoon 1 tennis voetbal Basketball
 Persoon 2 Voetbal Tennis zwemmen
 
