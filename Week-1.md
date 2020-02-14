@@ -13,7 +13,7 @@ Datingapp die populair is onder jongeren en relatief eenvoudig te gebruiken is.\
 
 ## Parship:
 
-www.parship.nl\
+www.parship.nl \
 Datingwebsite waarin 76% ouder is dan 30. Noemen zichzelf de nummer 1 datingwebsite voor serieuze relaties.\
 Van te voren moet je een persoonlijkheidstest invullen die uiteindelijk de basis is voor het koppelen aan een ander.\
 **Functionaliteiten**: Glimlach versturen, Bericht versturen en Liken.\
@@ -24,10 +24,7 @@ Van te voren moet je een persoonlijkheidstest invullen die uiteindelijk de basis
 * lexa: search, swipe, badges, free + paid (extras) (www.lexa.nl)
 * NovaMora
 
-## Gebruikersintresses
-
-## Functionaliteiten
-
 ## Style Guide
+
 
 
