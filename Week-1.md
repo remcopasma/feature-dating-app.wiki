@@ -30,8 +30,8 @@ https://www.novamora.nl/
 ## Style Guide
 ![](https://i.imgur.com/N71U2El.jpg)
 
-## Job Story
-Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sporten moet er een resultaat in de vorm van punten of percentage uitkomen.
+## Job Story (Dating voor sporter)
+Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sporten moet er een resultaat in de vorm van punten of percentage uitkomen. \
 Persoon 1 tennis voetbal Basketball
 Persoon 2 Voetbal Tennis zwemmen
 
