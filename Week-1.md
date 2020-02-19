@@ -17,9 +17,9 @@ Van te voren moet je een persoonlijkheidstest invullen die uiteindelijk de basis
 **Matchen**: Op basis van het invullen van een persoonlijkheidstest(20 minuten) worden er personen getoond die dichtbij jou persoonlijkheid passen. Hier hangt een score aan vast die matching punten heten.
 
 ## Happn:
-https://www.happn.com/nl/ \ 
-Happn is een app die is ontwikkeld om mensen terug te vinden die je op straat of in café tegen bent gekomen.
-**Functionaliteiten**
+https://www.happn.com/nl/ 
+Happn is een app die is ontwikkeld om mensen terug te vinden die je op straat of in café tegen bent gekomen. \
+**Functionaliteiten** \
 **Matchen**
 
 ## NovaMora:
@@ -32,9 +32,11 @@ https://www.novamora.nl/
 
 ## Job Story (Dating voor sporter)
 Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sporten moet er een resultaat in de vorm van punten of percentage uitkomen. \
-
 Gebruiker vult een formulier in geeft zijn voorkeuren van sport aan.
 Hierna wordt er een match percentage per persoon weergeven met mensen die in de database staan.
+
+## Octocat 
+Gedurende mijn stage van het afgelopen half jaar heb ik ontzettend veel met git moeten werken waardoor mijn kennis in git een stuk is verbeterd. Deze opdracht bracht mij dus niets nieuws, overigens is dit wel een leerzame oefening om git goed te begrijpen.
 
 
 
