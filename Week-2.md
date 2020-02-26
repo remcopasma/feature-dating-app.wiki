@@ -11,3 +11,6 @@ Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sp
 
 ## Wireflow
 ![](https://i.imgur.com/aGVlcc4.png)
+
+## Run
+Run was een prima opdracht voor mij om weer even mijn kennis over de CLI op te halen. Deze opdracht was prima te doen en geeft je een goed beeld van hoe de cli werkt.
