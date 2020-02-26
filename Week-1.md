@@ -19,13 +19,16 @@ Van te voren moet je een persoonlijkheidstest invullen die uiteindelijk de basis
 ## Happn:
 https://www.happn.com/nl/ 
 Happn is een app die is ontwikkeld om mensen terug te vinden die je op straat of in café tegen bent gekomen. \
-**Functionaliteiten** \
+**Functionaliteiten**: Liken of niet liken, bericht versturen, personen in de buurt bekijken via een kaart, onzichtbaarheid instellen en tijdens het aanmaken van een account korte vragenlijst invullen over jezelf. \
+
 **Matchen**
+Op basis van foto's van de ander, hierin speelt locatie leidende rol. Als je iemand tegenkomt in de trein of metro zul je die ook op jou kaart zien verschijnen.
 
 ## NovaMora:
 https://www.novamora.nl/
-**Functionaliteiten**
-**Matchen**
+Novamora.nl is dé datingsite voor singles en stellen die op zoek zijn naar een spannende date. Doordat Novamora.nl adverteert op radio en TV, melden zich dagelijks duizenden nieuwe leden aan.
+**Functionaliteiten: Foto swipen, knipogen en chatten**
+**Matchen: Dit is op basis van voorkeuren, interesses en eigenschappen **
 
 ## Style Guide
 ![](https://i.imgur.com/N71U2El.jpg)
