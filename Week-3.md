@@ -1,0 +1,2 @@
+## Feedback op mijn job story
+Na feedback van Nathan op mijn job story heb ik besloten om deze iets aan te passen. Een cijfer geven aan iedere sport is lastig om te bepalen wanneer je met welk cijfer een match hebt met iemand anders. Ik heb er voor gekozen om nu te matchen op basis van tags. De gebruiker kan in een dropdown een of meerdere sporten kiezen waardoor er dus gematcht wordt op tags.
