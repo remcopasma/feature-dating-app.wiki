@@ -4,7 +4,7 @@ Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sp
 ## Data die ik nodig heb
 * Personen(persoonsgegevens)
 * Soorten sport
-* Percentage d.m.v score per sport
+* Tags (tagId)
 
 ## Sitemap (Matchen)
 ![](https://i.imgur.com/Cl5dVyK.png)
@@ -12,6 +12,9 @@ Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sp
 ## Wireflow
 ![](https://i.imgur.com/tT2xAho.jpg?1)
 ![](https://i.imgur.com/aGVlcc4.png)
+
+## EJS
+Als template engine heb ik gekozen voor ejs omdat het gebruik van HTML en javascript hier makkelijk te gebruiken is. Ook heb ik geprobeerd om pug te gebruiken. Dit was mij echter niet helemaal gelukt omdat de documentatie site voor mij niet helemaal duidelijk was.
 
 ## Run
 Run was een prima opdracht voor mij om weer even mijn kennis over de CLI op te halen. Deze opdracht was prima te doen en geeft je een goed beeld van hoe de cli werkt.
