@@ -6,4 +6,4 @@ Een pagina aanmaken voor waar jou voorkeuren(tags) worden opgeslagen, zodat je k
 ![](https://i.imgur.com/Z6l2UEs.jpg)
 
 ## Linters
-Linters worden gebruikt om stijlfouten uit je code te halen. Ik heb dit in mijn projecten weleens gebruikt maar vond dit niet heel fijn werken. Ik bepaal en controleer liever zelf mijn files. Overigens denk ik dat als meerdere mensen aan een project gaan werken dat dit wel fijn werkt omdat iedereen zijn eigen code style heeft.
+Linters worden gebruikt om stijlfouten uit je code te halen. Ik heb dit in mijn projecten weleens gebruikt maar vond dit niet heel fijn werken omdat ik dit niet helemaal begreep. Ik bepaalde en controleerde liever zelf mijn files. Overigens denk ik dat als meerdere mensen aan een project gaan werken dat dit wel fijn werkt omdat iedereen zijn eigen code style heeft. Voor dit project ga ik nu gebruik maken van eslint, ik heb de config van airbnb hiervoor gebruikt op aanraden van de docent.
