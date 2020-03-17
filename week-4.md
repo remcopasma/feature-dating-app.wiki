@@ -17,8 +17,9 @@ Ook ben ik gaan kijken naar welke packages ik nu daadwerkelijk nodig heb en welk
 * Body-parser- Om het gebruik van req.body mogelijk te maken
 * eslint -- Om een code standaard aan te houden
 
-## Uiteindelijk wireflow // 
-Hierin heb ik ervoor gekozen om de gebruiker de tag te laten verwijderen op het moment dat hij of zij op andere sporten wilt zoeken.//
+## Uiteindelijk wireflow
+Hierin heb ik ervoor gekozen om de gebruiker de tag te laten verwijderen op het moment dat hij of zij op andere sporten wilt zoeken.
+
 ![Image description](https://i.imgur.com/FFFSLyK.jpg)  
 
 
