@@ -33,7 +33,7 @@ Novamora.nl is dé datingsite voor singles en stellen die op zoek zijn naar een 
 ## Style Guide
 ![](https://i.imgur.com/N71U2El.jpg)
 
-## Job Story (Dating voor sporter)
+## Job Story (Sportmatch) Versie 1
 Wanneer iemand een date zoekt op basis van gelijke interesse in verschillende sporten moet er een resultaat in de vorm van punten of percentage uitkomen. \
 Gebruiker vult een formulier in geeft zijn voorkeuren van sport aan.
 Hierna wordt er een match percentage per persoon weergeven met mensen die in de database staan.
