@@ -1,0 +1,2 @@
+## Database
+In deze week ben ik bezig geweest met de feedback verwerken en data naar de database toe te schrijven, te verwijderen en het uitlezen hiervan. Dit was een pittig proces maar is mij uiteindelijk wel gelukt. Na veel debuggen en niet opgeven heb ik wat ik naar de database toe kunnen schrijven en eruit kunnen halen. De personen worden opgehaald en gematcht op sporten. De tags die deze meekrijgen is vanuit de tag tabel.
