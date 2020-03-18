@@ -9,6 +9,13 @@ Een pagina aanmaken voor waar jou voorkeuren(tags) worden opgeslagen, zodat je k
 ## Linters
 Linters worden gebruikt om stijlfouten uit je code te halen. Ik heb dit in mijn projecten weleens gebruikt maar vond dit niet heel fijn werken omdat ik dit niet helemaal begreep. Ik bepaalde en controleerde liever zelf mijn files. Overigens denk ik dat als meerdere mensen aan een project gaan werken dat dit wel fijn werkt omdat iedereen zijn eigen code style heeft. Voor dit project ga ik nu gebruik maken van eslint, ik heb ervoor gekozen om zelf rules toe te voegen voor nu. Straks tijdens het samenwerken zullen we moeten bepalen welke rules we handig vinden.
 
+## Extensions
+De extensies die ik in visual studio code gebruik zijn 
+* .ejs -- herkent ejs 
+* Atom one dark theme -- Geeft kleuren van atom mee aan jou code
+* Auto close tag -- Geeft automatisch html/xml closing tag
+* Babel es6 es7  -- geeft rood syntax streepje als die iets niet leuk vindt
+
 ## ES6 
 Ik heb gekozen om gebruik te maken van Es6, het geeft jou de mogelijkheid om je code netjes en overzichtelijk te houden en heeft het gebruiken van arrow functions en template strings met zich mee gebracht. Door het volgen van de bootcamp en er zelf wat meer in te duiken heb ik hier nu een stuk beter beeld van.
 
