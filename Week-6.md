@@ -14,4 +14,7 @@ Helmet.js is een verzameling van 12 node modules die communiceren met Express. E
 Voor sommige van deze 12 HTTP-headers wordt Helmet automatisch ingesteld op de secure optie.
 De andere kan je zelf voor kiezen om deze te configureren.
 
+De 12 modules:
+![](blob:https://imgur.com/fb0f2bd4-8c72-4d97-b593-93bcefdf3f8e)
+
 
